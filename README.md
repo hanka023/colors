@@ -1,11 +1,11 @@
 # color.h lib  for printf 
 
-1) add **#include "color.h"** to your program file
+1)    add `#include "color.h"` to your program file
 
-2) run `./color.sh`
+2)    run `./color.sh`
 
-3) chose color number (for example 154)
+3)    chose color number (for example 154)
    
-4) print: printf (C154"Hello!\n"RESET);
+4)    print: `printf (C154"Hello!\n"RESET);`
    
 <img src = "color.png">
