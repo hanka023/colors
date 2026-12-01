@@ -4,7 +4,7 @@
 
 2)    run `./color.sh`
 
-3)    chose color number (for example 154)
+3)    choose color number (for example 154)
    
 4)    print: `printf (C154"Hello!\n"RESET);`
    
