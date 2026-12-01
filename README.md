@@ -1,6 +1,6 @@
 #Color library for printf
 
-<ing src = "color.png">
+<img src = "color.png">
 
 
 ##use
