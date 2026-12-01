@@ -1,4 +1,4 @@
-# color.h lib  for printf 
+# `color.h` lib  for printf 
 
 1)    add `#include "color.h"` to your program file
 
